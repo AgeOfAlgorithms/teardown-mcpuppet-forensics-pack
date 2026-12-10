@@ -1,0 +1,6 @@
+name = McPuppet Forensics Pack Vol 1
+author = AgeOfAlgorithms and Claude
+description = Forensics for the McPuppet Inventory System (required: enable it too, then play any map, single player or multiplayer). Fingerprint Kit: dust an item and see the last three people who touched it. Bleach: wipe an item clean of every print. Disposable Gloves: for 40 seconds, what you pick up or drop gets none of your prints. Buy them in the inventory's store.
+tags = Gameplay, Tool
+version = 2
+preview = preview_td.jpg
